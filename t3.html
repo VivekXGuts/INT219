@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: rgb(245, 243, 241);
+        }
+        .box{
+            width: 150px;
+            height: 150px;
+            background: rgb(202, 186, 202);
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            transition: trasform 0.5s, box-shadow 0.5s;
+
+        }
+        .box:hover{
+            transform: scale(1.5);
+            box-shadow: 0px 15px 30px rgba(0,0,0,0.3);
+            background: linear-gradient(to right,rgb(168, 149, 149),rgb(119, 119, 77),rgb(15, 31, 15));
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Hover</div>
+</body>
+</html>

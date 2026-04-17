@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let student={
+        //     name: "Vivek",
+        //     age: 20
+        // }
+        // student.course="Btech cse" //add new property
+        // document.write(student.name + "<br>")
+        // document.write(student.age+"<br>")
+        // document.write(student.course)
+
+        //change a property
+        //  let student={
+        //     name: "Vivek",
+        //     age: 20
+        // }
+        // student.course="Btech cse" //add new property
+        // student.age=22;
+      
+        // document.write(student.age)
+
+        //object with a function
+        // let student={
+        //     name: "xyz",
+        //     greet : function(){
+        //         return "hello " + this.name;
+        //     }
+
+        // }
+        // document.write(student.greet());
+
+        let employee = {
+            name: "Ravi",
+            id: "1",
+            dept: "CSE",
+            salary: "2Rs"
+        }
+        document.write(employee.name + "<br>");
+        document.write(employee.id + "<br>");
+        document.write(employee.dept + "<br>");
+        document.write(employee.salary + "<br>");
+        employee.designation="examiner";
+        employee.salary="1RS";
+        function greet(){
+            document.write("Hello " + employee.designation + " " + employee.salary);
+        }
+        greet();
+    </script>
+</body>
+</html>

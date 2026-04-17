@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Student details</h2>
+    <button onclick="showDetails()">Button</button>
+    <p id="output"></p>
+
+    <script>
+        let Student={
+            name: "Vivek Rahar"
+        }
+
+        let course=Object.create(Student)
+        {
+            course.c="BTECH CSE"
+        }
+
+        let subject=Object.create(course)
+        {
+            subject.sub="MATHS"
+        }
+
+        function showDetails()
+        {
+            let result=" "
+            result+="Student Name: "+subject.name +"<br>"
+            result += "Student Course: "+subject.c+"<br>"
+            result+= "Student Subject: " + subject.sub+"<br>"
+
+             document.getElementById("output").innerHTML=result
+        }
+
+    </script>
+</body>
+</html>

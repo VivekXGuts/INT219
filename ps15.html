@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>book prices</h2>
+    <button onclick="showPrice()">price</button>
+    <p id="one"></p>
+
+    <script>
+        function showPrice()
+        {   
+            let result=" "
+            result+="Price of hindi book : 10000<br>"
+            document.getElementById("one").innerHTML=result
+            
+            setTimeout(function(){
+                let frenchBook={
+                    fprice: "30000"
+                }
+                
+                let englishBook = Object.create(frenchBook)
+                document.getElementById("one").innerHTML+="French book price: "+englishBook.fprice+"<br>"
+                document.getElementById("one").innerHTML+="English book price: "+englishBook.fprice+"<br>"
+            },3000)
+
+        }
+
+    </script>
+</body>
+</html>

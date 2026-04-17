@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard</title>
+
+<style>
+
+body{
+    font-family:'Times New Roman', Times, serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+.navbar{
+    background:#2c3e50;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+.navbar button{
+    padding:8px 15px;
+    border:none;
+    background:#3498db;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.container{
+    display:flex;
+}
+
+.sidebar{
+    width:200px;
+    background:#34495e;
+    min-height:100vh;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar li{
+    padding:15px;
+    color:white;
+    border-bottom:1px solid #555;
+    cursor:pointer;
+}
+
+.sidebar li:hover{
+    background:#2c3e50;
+}
+
+.content{
+    flex:1;
+    padding:20px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    border-radius:8px;
+}
+
+.card button{
+    margin-top:10px;
+    padding:8px 15px;
+    background:#27ae60;
+    border:none;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.force-box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:250px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.force-box input{
+    width:100%;
+    padding:8px;
+    margin-top:10px;
+}
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .card,
+.dark .force-box{
+    background:#1e1e1e;
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+<h2>Student Dashboard</h2>
+<button onclick="toggleMode()">Dark Mode</button>
+</header>
+
+<div class="container">
+
+<aside class="sidebar">
+<ul>
+<li>Home</li>
+<li>Courses</li>
+<li>Assignments</li>
+<li>Profile</li>
+</ul>
+</aside>
+
+<main class="content">
+
+<h2>Welcome Student</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="spiderman_wallpaper.jpeg">
+<h3>Front Web Development</h3>
+<p>This is web development</p>
+<button onclick="showCourse('Web Tech')">View</button>
+</div>
+
+<div class="card">
+<img src="berserk-knight-guts-5120x2880-18713(1).jpg">
+<h3>Advanced Web Development</h3>
+<p>This is backend subject</p>
+<button onclick="showCourse('Node JS')">View</button>
+</div>
+
+<div class="force-box">
+<h3>Contact Teacher</h3>
+<input type="text" id="name" placeholder="Enter name">
+<input type="text" id="msg" placeholder="Enter message"><br><br>
+<button onclick="sendMsg()">Send</button>
+</div>
+
+</div>
+
+</main>
+</div>
+
+<script>
+
+function toggleMode(){
+document.body.classList.toggle("dark")
+}
+
+function showCourse(course){
+alert("Opening course: "+course)
+}
+
+function sendMsg(){
+let name=document.getElementById("name").value
+let msg=document.getElementById("msg").value
+alert(name+" sent message: "+msg)
+}
+
+</script>
+
+</body>
+</html>

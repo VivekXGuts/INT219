@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="runCode()">Run code</button>
+    <p id="two"></p>
+    <script>
+        function runCode()
+        {
+            let result=" "
+            console.log(" Task 1 started")
+            result+="Tak 1 started <br>"
+
+            setTimeout(function(){
+                console.log("Task 2 completed after 4 sec")
+                document.getElementById("two").innerHTML +=
+                "Task 2 completed after 4 sec <br>"
+            },4000)
+            console.log("Task 3 finsihed!")
+            result+="Task 3 finished!<br>"
+
+            document.getElementById("two").innerHTML=result
+
+
+        }
+    </script>
+</body>
+</html>

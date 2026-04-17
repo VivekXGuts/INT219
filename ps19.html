@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Phone Comparison</title>
+<link rel="stylesheet" href="ps19.css">
+</head>
+
+<body>
+
+<h2 class="title">Compare Smartphones</h2>
+
+<div class="container">
+
+<div class="card" onclick="selectPhone(this)">
+<img src="https://via.placeholder.com/120x200" alt="Phone A">
+
+<h3>Phone A</h3>
+<p class="price">$600</p>
+
+<div class="specs">
+<p>Display : 6.5" OLED</p>
+<p>Camera : 108MP</p>
+<p>Battery : 4500mAh</p>
+<p>Processor : Snapdragon 888</p>
+</div>
+
+<button>Select</button>
+
+</div>
+
+
+<div class="card selected" onclick="selectPhone(this)">
+<img src="https://via.placeholder.com/120x200" alt="Phone B">
+
+<h3>Phone B</h3>
+<p class="price">$700</p>
+
+<div class="specs">
+<p>Display : 6.4" AMOLED</p>
+<p>Camera : 64MP</p>
+<p>Battery : 5000mAh</p>
+<p>Processor : Snapdragon 8 Gen1</p>
+</div>
+
+<button>Select</button>
+
+</div>
+
+
+<div class="card" onclick="selectPhone(this)">
+<img src="https://via.placeholder.com/120x200" alt="Phone C">
+
+<h3>Phone C</h3>
+<p class="price">$650</p>
+
+<div class="specs">
+<p>Display : 6.7" FHD</p>
+<p>Camera : 48MP</p>
+<p>Battery : 4800mAh</p>
+<p>Processor : Snapdragon 870</p>
+</div>
+
+<button>Select</button>
+
+</div>
+
+</div>
+
+<script src="script.js">function selectPhone(phone){
+
+let cards = document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+card.classList.remove("selected");
+});
+
+phone.classList.add("selected");
+
+}</script>
+
+</body>
+</html>

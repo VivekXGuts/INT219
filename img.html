@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="mainImage" src="berserk.jpg" width="300" height="200">
+    <br>
+    <br>
+    <img src="image1.jpg" width="60" height="40" onclick="changeImage(this)">
+    <img src="image2.jpg" width="60" height="40" onclick="changeImage(this)">
+    <img src="image3.jpg" width="60" height="40" onclick="changeImage(this)">
+
+<script>
+    function changeImage(img)
+    {
+        document.getElementById("mainImage").src=img.src
+    }
+</script>
+
+</body>
+</html>

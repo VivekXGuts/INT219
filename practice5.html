@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        form {
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        #output {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #f0f0f0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form id="registrationForm">
+        <input type="text" id="username" placeholder="Enter Username" required>
+        <input type="email" id="email" placeholder="Enter Email" required>
+        <input type="tel" id="contact" placeholder="Enter Contact Number" required>
+        <button type="button" id="submitBtn">Submit</button>
+    </form>
+    <div id="output"></div>
+
+    <script>
+        const submitBtn = document.getElementById('submitBtn');
+        const outputDiv = document.getElementById('output');
+
+     
+        submitBtn.addEventListener('mouseover', function() {
+            submitBtn.style.backgroundColor = 'red';
+        });
+
+       
+        submitBtn.addEventListener('mouseout', function() {
+            submitBtn.style.backgroundColor = 'blue';
+        });
+
+        
+        submitBtn.addEventListener('click', function() {
+            submitBtn.innerText = 'Submitted';
+
+            const username = document.getElementById('username').value;
+            const email = document.getElementById('email').value;
+            const contact = document.getElementById('contact').value;
+
+            outputDiv.innerHTML = `<p><strong>User Details:</strong><br>
+            Username: ${username}<br>
+            Email: ${email}<br>
+            Contact: ${contact}</p>`;
+        });
+    </script>
+</body>
+</html>

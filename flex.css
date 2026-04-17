@@ -1,0 +1,14 @@
+.container{
+    display: flex;
+    justify-content: center; /*it is used for horizontal alignment */ 
+    align-items: center;
+    gap: 100px;
+    height: 100vh;
+    background-color: rgb(178, 178, 174);
+}
+
+.box{
+    padding: 20px;
+    background-color: aquamarine;
+    border: 2px solid blue;
+}

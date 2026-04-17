@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="one"></p>
+    <p id="two"></p>
+    <p id="three"></p>
+    <p id="four"></p>
+
+    <script>
+        let studentName="vivek"
+
+        function showMarks()
+        {
+            let cpp=15
+            let maths=24
+            let java=23
+
+            document.getElementById("one").innerHTML = "Student name: " +studentName
+            document.getElementById("two").innerHTML = "CPP marks: " +cpp+"/30"
+            document.getElementById("three").innerHTML = "Maths marks: " +maths+"/30"
+            document.getElementById("four").innerHTML = "Java marks: " +java+"/30"
+
+            console.log(studentName)
+            console.log(cpp)
+            console.log(maths)
+            console.log(java)
+
+
+        }
+        showMarks()
+    </script>
+
+</body>
+</html>

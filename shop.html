@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class product{
+            constructor(name,price,category="Machines")
+            {
+                this.name=name
+                this.price=price
+                this.category=category
+            }
+            displayProducts(){
+                console.log("Name: " +this.name)
+                console.log("price: " +this.price)
+                console.log("category: " +this.category)
+            }
+            calculateTotal=(...price)=>{
+                const total=price.reduce((sum,price)=>sum+price,0)
+                return total
+            }
+            processPayment=(totalAmount)=>{
+                return new Promise((resolve,reject)=>{
+                    setTimeout(()=>{
+                        if(totalAmount>0){
+                            resolve("Payment successfull, total price " +totalAmount)
+                        }
+                        else{
+                            reject("payment failed")
+                        }
+                    },2000)
+                })
+            }
+        }
+        const show=async(amount)=>{
+            try{
+                const message=await processPayment(amount)
+                console.log(message)
+            }
+            catch(error){
+                console.log(error)
+            }
+        }
+
+        const main=()=>{
+            const product1=new product("Laptop", 40000, "Electronics")
+            const product2=new product("Mouse", 1000)
+            const product3=new product("keyboard", 2000)
+            console.log("product details: ")
+            product1.displayProducts()
+            console.log()
+
+            product2.displayProducts()
+            console.log()
+
+            product3.displayProducts()
+            console.log()
+
+            let prices=[product1.price, product2.pricve, product3.price]
+            let [a1,a2,a3]=prices
+
+            console.log("product prices")
+            console.log("price 1 " +a1)
+            console.log("price 2 " +a2)
+            console.log("price 3 " +a3)
+
+            let updatePrice=[...price,500]
+            console.log("updated price "+updatePrice)
+
+            const totalAmount=calculateTotal(...updatePrice)
+
+            console.log(`total amount : ${totalAmount}`)
+
+            showPaymentStatus(totalAmount)
+        }
+        main()
+    </script>
+</body>
+</html>

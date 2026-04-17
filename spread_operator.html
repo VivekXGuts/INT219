@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let arr1=[20,40]
+        // let arr2=[...arr1, 30,60,50]
+        // //arr2=[20,40,30,60,50]
+        // console.log(arr2)
+
+        // //passing array to function
+        // function sum(a,b,c)
+        // {
+        //     return a+b+c
+        // }
+        // let arr=[20,30,40]
+        // console.log(sum(...arr))
+        function multiply(a,b,c,d)
+        {
+            return a*b*c*d
+        }
+        function arithmetic(a,b,c,d)
+        {
+            return a+b*c-d
+        }
+        let arr1=[4,3,2,1]
+        console.log(multiply(...arr1))
+        console.log(arithmetic(...arr1))
+
+    </script>
+</body>
+</html>

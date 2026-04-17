@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock</title>
+    <style>
+        body{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2 id="clock"></h2>
+
+    <script>
+        function updateClock(){
+            let now=new Date()
+            let timeString = now.toLocaleTimeString()
+            let dateString=now.toLocaleDateString()
+            document.getElementById("clock").innerText=timeString +dateString
+        }
+
+        setInterval(updateClock, 1000)
+        updateClock()
+    </script>
+</body>
+</html>

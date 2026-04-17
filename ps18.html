@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grid Example</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f2f2f2;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.one{
+display:grid;
+
+grid-template-columns: repeat(2, 1fr);
+
+grid-template-rows: auto;
+
+gap:20px;
+
+padding:20px;
+
+background:white;
+
+border-radius:10px;
+
+box-shadow:0 50px 15px rgba(0,0,0,0.2);
+
+}
+
+.one img{
+width:200px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.one img:hover{
+transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="one">
+
+<img src="spiderman_wallpaper.jpeg">
+<img src="spiderman_wallpaper.jpeg">
+<img src="spiderman_wallpaper.jpeg">
+<img src="spiderman_wallpaper.jpeg">
+
+</div>
+
+</body>
+</html>

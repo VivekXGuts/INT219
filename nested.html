@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function bankAccount(accountHolder){
+            var balance=1000
+
+            function deposit(amount){
+                balance=balance+amount
+                console.log(accountHolder + "deposited " + amount)
+                console.log("New balance: " +balance)
+            }
+            function withdraw(amount){
+                balance=balance-amount
+                console.log(accountHolder + "withdraw" + amount)
+                console.log("remaining balance: ",balance)
+            }
+            deposit(200)
+            withdraw(100)
+        }
+        bankAccount('Vivek')
+    </script>
+</body>
+</html>

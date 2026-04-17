@@ -1,0 +1,31 @@
+.header{
+    background-color: lightblue;
+    border: 2px solid blue;
+    margin-bottom: 20px;
+}
+.header-container{
+    padding: 20px;
+    text-align: center;
+}
+.section{
+    margin: 20px;
+}
+.card{
+    width: 300px;
+    border: 1px solid yellow;
+    padding: 16px;
+    margin: auto;
+    background-color: aliceblue;
+}
+*{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(199, 205, 205);
+}
+.footer-content{
+    border: 2px solid black;
+    padding: 16px;
+    margin: auto;
+    text-align: center;
+    width: 300px;
+    background-color: beige;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Appointment Manager</title>
+</head>
+<body>
+
+<h2>Appointment Management System</h2>
+
+<form id="appointmentForm">
+    <input type="text" id="name" placeholder="Enter Name" required><br><br>
+    <input type="date" id="date" required><br><br>
+    <input type="time" id="time" required><br><br>
+    <button type="submit">Add Appointment</button>
+</form>
+
+<h3>Appointments List:</h3>
+<ul id="appointments"></ul>
+
+<script>
+    const form = document.getElementById("appointmentForm");
+    const appointmentsList = document.getElementById("appointments");
+
+    form.addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById("name").value;
+        const date = document.getElementById("date").value;
+        const time = document.getElementById("time").value;
+
+        
+        const li = document.createElement("li");
+
+        
+        li.textContent = name + " - " + date + " at " + time + " ";
+
+        
+        const deleteBtn = document.createElement("button");
+        deleteBtn.textContent = "Delete";
+
+        
+        deleteBtn.addEventListener("click", function() {
+            appointmentsList.removeChild(li);
+        });
+
+        
+        li.appendChild(deleteBtn);
+
+        appointmentsList.appendChild(li);
+
+        
+        form.reset();
+    });
+</script>
+
+</body>
+</html>

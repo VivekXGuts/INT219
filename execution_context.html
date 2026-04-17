@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Execution context</title>
+</head>
+<body>
+    <h2>I am atomic</h2>
+
+    <p id="output1"></p>
+    <p id="output2"></p>
+
+    <script>
+        //global variables
+        let studentName="ABC"
+
+        //Global variable
+        let course="BTECH CSE"
+
+        //global function
+        function showStudent()
+        {
+            document.getElementById("output1").innerHTML = 
+            "Student Name: "+studentName
+        }
+
+        //another function
+        function showCourse()
+        {
+            document.getElementById("output2").innerHTML = 
+            "Student Course: " +course
+        }
+
+        //calling function
+        showStudent()
+        showCourse()
+
+        //accessing global variables directly
+        console.log(studentName)
+        console.log(course)
+    </script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+    <style>
+        body{
+            background-color: rgb(158, 189, 216);
+        }
+        h1{
+            text-align: center;
+        }
+        .one{
+            text-align: center;
+
+        }
+        button{
+            color: rgb(30, 30, 162);
+            background-color: rgb(112, 152, 152);
+            border: 2px solid rgb(46, 49, 30);
+            border-radius: 10px;
+            margin: 20px;
+            padding: 10px;
+            
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <script>
+        // function add()
+        // {
+        //     let num1=5;
+        //     let num2=8;
+        //     let num3=num1+num2;
+        //     alert("Addition: " +num3);
+        // }
+
+        function mul(){
+            let num1=5;
+            let num2=10;
+            let num3=num1*num2;
+            alert("Multiply: " +num3);
+        }
+        function div(){
+            let num1=5;
+            let num2=10;
+            let num3=num2/num1;
+            alert("Division: " +num3);
+        }
+        function mod(){
+            let num1=5;
+            let num2=10;
+            let num3=num2%num1;
+            alert("Modulus: " +num3);
+        }
+        function sub(){
+            let num1=5;
+            let num2=10;
+            let num3=num1-num2;
+            alert("Subtraction: " +num3);
+        }
+    </script>
+<div class="one">
+    <button onclick="add()">ADD</button>
+    <button onclick="mul()">Multiply</button>
+    <button onclick="div()">Division</button>
+    <button onclick="mod()">Mod</button>
+    <button onclick="sub()">Subtraction</button>
+</div>
+    
+</body>
+</html>

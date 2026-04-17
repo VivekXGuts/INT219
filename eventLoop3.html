@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="getResult()">Result</button>
+    <p id="two"></p>
+
+    <script>
+        function getResult()
+        {
+            let result=" "
+            result+="Student 1 : Passed exam <br>"
+            
+            setTimeout(function(){
+                document.getElementById("two").innerHTML="Result awaited <br>"
+            },2000)
+
+            result+="Student 3: failed exam <br>"
+
+            setTimeout(function(){
+                document.getElementById("two").innerHTML="calculating complete result, please wait for 5 seconds <br>"
+            },5000)
+
+            document.getElementById("two").innerHTML=result
+        }
+    </script>
+</body>
+</html>

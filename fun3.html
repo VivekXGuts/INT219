@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function class10(){
+            num1=Number(document.getElementById('marks').value);
+            num2=Number(document.getElementById('total').value);
+            percent=(num1/num2)*100;
+            document.getElementById('result1').innerText = "The percentage in 10th class is: "+percent;
+        }
+        function class12(){
+            num3=Number(document.getElementById('mark1').value);
+            num4=Number(document.getElementById('mark_total').value);
+            percentage=(num3/num4)*100;
+            document.getElementById('result2').innerText = "The percentage in 12th class is: "+percentage;
+        }
+    </script>
+
+    <div class="10">
+        <input type="text" id="marks" placeholder="Enter Marks of 10th class">
+        <input type="text" id="total" placeholder="Enter total Marks of 10th class">
+        <button onclick="class10()">10th percentage</button>
+        <p id="result1"></p>
+    </div>
+    <div class="12">
+        <input type="text" id="mark1" placeholder="Enter Marks of 12th class">
+        <input type="text" id="mark_total" placeholder="Enter total Marks of 12th class">
+        <button onclick="class12()">12th percentage</button>
+        <p id="result2"></p>
+    </div>
+    
+    
+    
+    
+
+</body>
+</html>

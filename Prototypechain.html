@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>prototype chain</h2>
+    <button onclick="showDetails()">Button</button>
+    <p id="output"></p>
+
+    <script>
+        let grandParent={
+            house: "Big white Mansion"
+        }
+
+        //Parent Object (inherit grandparent)
+
+        let Parent =Object.create(grandParent)
+        parent.car="BMW"
+
+        //Child object(inherit parent)
+
+        let child = Object.create(parent)
+        child.bike="Bullet"
+
+        //function to display
+
+        function showDetails()
+        {
+            let result = " "
+            result+="Bike :" + child.bike +"<br>"
+            result += "Car :" +child.car +"<br>"
+            result+= "House :" +child.house +"<br>"
+
+            document.getElementById("output").innerHTML=result
+        }
+    </script>
+</body>
+</html>

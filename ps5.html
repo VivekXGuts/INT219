@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form id="registrationForm">
+        <label id="name">Name:</label>
+        <input type="text" id="name"><br><br>
+        <label id="email">Email: </label>
+        <input type="email" id="email"><br><br>
+        <label id="Number">Number: </label>
+        <input type="tel" id="Number"><br><br>
+
+    </form>
+    <button id="button">Submit</button>
+
+    <p id="output" style="height: 200px; width: 200px; background-color: aqua;"></p>
+
+    <script>
+        document.getElementById("output").onmouseover=function()
+        {
+            output.style.backgroundColor="yellow"
+        }
+        document.getElementById("output").onmouseout=function()
+        {
+            output.style.backgroundColor="red"
+        }
+         document.getElementById("button").onclick=function()
+        {
+            let text=document.getElementById("output")
+            if(output.style.display==="Submit")
+        {
+            output.style.display="block"
+            this.innerText="Submitted"
+        }
+        else{
+            output.style.display="none"
+            this.innerText="Submit"
+        }
+        }
+
+    </script>
+</body>
+</html>

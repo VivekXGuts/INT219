@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>scope chain examples</title>
+</head>
+<body>
+    <h1>This is scope chain</h1>
+
+    <p id="output"></p>
+
+    <script>
+        //global variable
+        let uni = "LPU"
+
+        function outerFunction()
+        {
+            //outer function scope
+            let course = "Btech CSE"
+
+            function innerFunction()
+            {
+                //inner function scope
+                let studentName="ABC"
+
+                //scope chain
+                document.getElementById("output").innerHTML = "Student : " +studentName + "<br>"+
+                "course : " +course + "<br>"+
+                "University : " +uni 
+
+                console.log(studentName)
+                console.log(course)
+                console.log(uni)
+
+            }
+            innerFunction()//calling the inner function
+        }
+        outerFunction()//calling the outer function
+        
+    </script>
+</body>
+</html>

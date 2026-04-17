@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function execution context</title>
+</head>
+<body>
+    <h2>Function execution context</h2>
+    <p id="one"></p>
+    <p id="two"></p>
+
+    <script>
+        //global variable
+        let uni="LPU"
+
+        function showStudent()
+        {
+            // Function execution context
+
+            let studentName="ABC"
+            document.getElementById("one").innerHTML = 
+            "Student Name : " +studentName
+
+            document.getElementById("two").innerHTML = 
+            "University: " +uni
+
+            console.log("inside function : ")
+            console.log(studentName)
+            console.log(uni)
+        }
+
+        //calling function
+        showStudent()
+
+    </script>
+</body>
+</html>

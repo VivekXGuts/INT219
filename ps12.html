@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="output"></p>
+
+    <script>
+        let productName="smartphone"
+
+        function showProduct()
+        {
+            let price=10000
+            function showDetails()
+            {
+                let category="electronics"
+                document.getElementById("output").innerHTML = "Product Name : " + productName+"<br>" + 
+                "Product Price: " +price +"<br>" + "Product category : "+category
+
+                console.log(productName)
+                console.log(price)
+                console.log(category)
+
+            }
+            showDetails()
+        }
+        showProduct()
+    </script>
+</body>
+</html>

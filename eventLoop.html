@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Restaurant loop</h2>
+    <button onclick="serveCustomer()">Start service</button>
+    <p id="output"></p>
+    <script>
+        function serveCustomer()
+        {
+            let result=" "
+            //Customer 1
+            result += "Customer 1 : Serve Water <br>"
+            console.log("Customer 1 : serve water")
+
+            //Customer 2 request
+            setTimeout(function(){
+                document.getElementById("output").innerHTML += 
+                "Customer 2 : Serve the dish <br>"
+                console.log("Customer 2 : Serve the dish")
+            },3000)
+
+            //customer 3 request
+            result+="Customer 3 : serve cold drink <br>"
+            console.log("Customer 3 : serve cold drink")
+
+            document.getElementById("output").innerHTML=result
+        }
+
+    </script>
+</body>
+</html>
